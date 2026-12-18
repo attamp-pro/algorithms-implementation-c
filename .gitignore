@@ -1,0 +1,10 @@
+# Compiler outputs
+*.exe
+*.o
+*.obj
+*.out
+*.a
+*.so
+*.dll
+build/
+a.out
